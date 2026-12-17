@@ -1,0 +1,21 @@
+# Python & ML
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node & Frontend
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.env
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

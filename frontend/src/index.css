@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #050b18;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(14, 165, 233, 0.12), transparent),
+      radial-gradient(circle at 85% 85%, rgba(37, 99, 235, 0.08), transparent);
+    min-height: 100vh;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.glass-panel {
+  background: rgba(11, 20, 38, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.65);
+}
+
+.glass-panel-subtle {
+  background: rgba(15, 27, 50, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070e1f;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e3357;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0ea5e9;
+}
+
+/* Leaflet dark override for crisp command center look (with subtle topographic grid fallback) */
+.leaflet-container {
+  background-color: #070e1f !important;
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    radial-gradient(circle at 50% 45%, rgba(14, 165, 233, 0.12), transparent 70%) !important;
+  background-size: 36px 36px, 36px 36px, 100% 100% !important;
+  font-family: 'Inter', sans-serif !important;
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #0d182d !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.7);
+}
+.leaflet-tooltip {
+  background: rgba(5, 11, 24, 0.88) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(56, 189, 248, 0.35) !important;
+  box-shadow: none !important;
+  padding: 2px 6px !important;
+}
